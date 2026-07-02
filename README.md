@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá! Eu sou Danilo Campioni 👋
 
-<!--
-**danilocampioni/danilocampioni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Back-end em transição de carreira, com mais de 12 anos de experiência em Tecnologia da Informação.
 
-Here are some ideas to get you started:
+Durante minha trajetória profissional atuei com infraestrutura, administração de servidores, Active Directory, VMware, SQL e sistemas corporativos. Atualmente direciono minha carreira para Desenvolvimento de Software, com foco em aplicações Back-end utilizando Node.js.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+JavaScript
+
+TypeScript
+
+Node.js
+
+Fastify
+
+Express.js
+
+PostgreSQL
+
+SQL
+
+Git
+
+Docker (em aprendizado)
+
+## Projeto em destaque
+
+### Fastify Video API
+
+API REST desenvolvida com Node.js utilizando Fastify, PostgreSQL e Swagger/OpenAPI.
+
+Em breve este repositório dará lugar ao principal projeto do meu portfólio: um Sistema de Gestão de Estoque desenvolvido com arquitetura profissional.
+
+Sempre buscando evoluir como desenvolvedor através de projetos práticos e estudo contínuo.
